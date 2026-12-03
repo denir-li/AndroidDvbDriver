@@ -36,6 +36,7 @@
     <usb-device vendor-id="0x0ccd" product-id="0x00d3"/> <!-- TerraTec Cinergy T Stick RC (Rev. 3)           -->
     <usb-device vendor-id="0x0ccd" product-id="0x00d7"/> <!-- TerraTec Cinergy T Stick+                      -->
     <usb-device vendor-id="0x0ccd" product-id="0x00e0"/> <!-- TerraTec NOXON DAB Stick (rev 2)               -->
+    <usb-device vendor-id="0x1164" product-id="0x3284"/> <!-- UPMOST DVB171 USB DVB-T dongle                 -->
     <usb-device vendor-id="0x15a4" product-id="0x1000"/> <!-- Afatech AF9035 reference design                -->
     <usb-device vendor-id="0x15a4" product-id="0x1001"/> <!-- Afatech AF9035 reference design                -->
     <usb-device vendor-id="0x15a4" product-id="0x1002"/> <!-- Afatech AF9035 reference design                -->
@@ -57,6 +58,7 @@
     <usb-device vendor-id="0x1b80" product-id="0xe411"/> <!-- Sveon STV22 Dual DVB-T HDTV                    -->
     <usb-device vendor-id="0x1d19" product-id="0x1101"/> <!-- Dexatek DK DVB-T Dongle                        -->
     <usb-device vendor-id="0x1d19" product-id="0x1102"/> <!-- Dexatek DK mini DVB-T Dongle                   -->
+    <usb-device vendor-id="0x1d19" product-id="0x110b"/> <!-- FunUV TV9135 USB DVB-T dongle                  -->
     <usb-device vendor-id="0x1d19" product-id="0x110c"/> <!-- OEO Design iDTV S MobileTV dongle (OEO5220)    -->
     <usb-device vendor-id="0x1d19" product-id="0x1104"/> <!-- MSI DIGIVOX Micro HD                           -->
     <usb-device vendor-id="0x1f4d" product-id="0xa115"/> <!-- EVOLVEO XtraTV stick                           -->
@@ -66,6 +68,7 @@
     <usb-device vendor-id="0x2013" product-id="0x25a"/>  <!-- PCTV AndroiDTV (78e)                           -->
     <usb-device vendor-id="0x2013" product-id="0x262"/>  <!-- PCTV microStick (79e)                          -->
     <usb-device vendor-id="0x2040" product-id="0xf900"/> <!-- Hauppauge WinTV-MiniStick 2                    -->
+    <usb-device vendor-id="0x282d" product-id="0x0608"/> <!-- FunUV TV1520 USB DVB-T dongle                  -->
     <usb-device vendor-id="0x413"  product-id="0x6a05"/> <!-- Leadtek WinFast DTV Dongle Dual                -->
     <usb-device vendor-id="0x48d"  product-id="0x9005"/> <!-- ITE 9135(9005) Generic                         -->
     <usb-device vendor-id="0x48d"  product-id="0x9006"/> <!-- ITE 9135(9006) Generic                         -->
